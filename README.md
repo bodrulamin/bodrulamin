@@ -1,66 +1,31 @@
+# Bodrul Amin
 
-<h1 align="center">Hi 👋, I'm Bodrul Amin</h1>
-<h3 align="center">A passionate Software Engineer from Bangladesh</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bodrulamin&label=Profile%20views&color=0e75b6&style=flat" alt="bodrulamin" /> </p>
+Full-stack software engineer in Bangladesh, working mostly on the Java backend.
 
+At [Millennium Information Solution](https://mislbd.com) I work on **AbabilNG**, an Islamic core banking platform: Spring Boot services, data access, and the middleware that connects it to the SWIFT network.
 
-- 🔭 I’m currently working on [Ababil-NG](https://mislbd.com)
-- 👯 I’m looking to collaborate on [Banglish-Notify](https://github.com/bodrulamin/Banglish-Notify)
-- 🌱 I’m currently learning **Spring Security, Angular, AWS, GCP **
-- 💬 Ask me about **Spring Boot, Angular, Flutter**
-- 📫 How to reach me **bodrulaminiu@gmail.com**
-- 👨‍💻 All of my projects are available at **bodrulamin.web.app**
-- 📄 Know about my experiences **bodrulamin.web.app**
+Outside work I build my own products from architecture to deployment: Quarkus APIs, Next.js web apps, Flutter mobile apps, payments, and AI voice-call broadcasts with ElevenLabs.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bodrulamin&theme=default" alt="bodrulamin" /></a> </p>
+### Projects
 
-<div> <a href="https://www.linkedin.com/in/bodrulamin" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-<a href="https://github.com/bodrulamin" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-<a href = "mailto:bodrulaminiu@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div><h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/bodrulamin" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/linked-in-alt.svg" alt="bodrulamin" height="30" width="40" /></a><a href="https://www.leetcode.com/bodrulamin" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/leet-code.svg" alt="bodrulamin" height="30" width="40" /></a><a href="https://stackoverflow.com/users/5562467" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/stack-overflow.svg" alt="5562467" height="30" width="40" /></a></p>
+Most of the source is private. Architecture write-ups are on [bodrulamin.com](https://bodrulamin.com/work/).
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/java-original.svg" alt="Java" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Mobile/dartlang-icon.svg" alt="Dart" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/javascript-original.svg" alt="Javascript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/typescript-original.svg" alt="Typescript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/angular.svg" alt="Angular" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/css3-original-wordmark.svg" alt="Css" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/html5-original-wordmark.svg" alt="HTML" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Backend/springio-icon.svg" alt="Spring" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Backend/rabbitmq-icon.svg" alt="rabbitMq" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Backend/graphql-icon.svg" alt="Graphql" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/mysql-original-wordmark.svg" alt="Mysql" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/oracle-original.svg" alt="Oracle" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/postgresql-original-wordmark.svg" alt="Postgresql" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/redis-original-wordmark.svg" alt="Redis" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/BackendService/firebase-icon.svg" alt="Firebase" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Devops/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Devops/google_cloud-icon.svg" alt="Google Cloud" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Devops/kubernetes-icon.svg" alt="Kubernetes" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Devops/amazonwebservices-original-wordmark.svg" alt="Amazon Web Services" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Mobile/flutterio-icon.svg" alt="Flutter" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Software/figma-icon.svg" alt="Figma" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Software/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
-</p>
+| Project | What it is |
+|---|---|
+| [EduCSP](https://bodrulamin.com/work/educsp/) | Multi-tenant SaaS for schools, madrasas and coaching centres: admissions, attendance, fees, exams, guardian SMS and voice calls |
+| [Shongothon](https://bodrulamin.com/work/shongothon/) | Branches, committees and members for organisations that run through a national network, on Android and the web |
+| [Revolop Commerce](https://bodrulamin.com/work/revolop-commerce/) | Storefront, merchant console and API for an online shop, with payments, courier delivery and stock control |
+| [HomeoChamber](https://bodrulamin.com/work/homeochamber/) | Practice management for homeopathic doctors, in Bangla and English (early stage) |
+| [Shikkhon](https://play.google.com/store/apps/details?id=bodrulamin.shikkhon) | Educational reading app for Android |
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/bodrulamin"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="bodrulamin" /></a><a href="https://ko-fi.com/bodrulamin"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="bodrulamin" /></a></p><br><br>
+### Tools I use
 
-<h3 align="left">Stars</h3>
-<img align="left" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bodrulamin&hide_progress=true&theme=default" alt=bodrulamin />
+- **Backend:** Java, Spring Boot, Quarkus, JPA and Hibernate, REST, microservices
+- **Front end and mobile:** Angular, TypeScript, Next.js, Flutter
+- **Databases:** PostgreSQL, Oracle, MySQL
+- **Integrations:** SWIFT messages, SSLCommerz, SMS and voice-call gateways, ElevenLabs
+- **DevOps:** Docker, CI/CD, Linux, AWS
 
-<p>&nbsp;<img align="center" height="180em" src="https://github-readme-stats.vercel.app/api?username=bodrulamin&show_icons=true&locale=en&theme=default" alt="bodrulamin" /></p>
+### Links
 
-
-<a href="https://github.com/bodrulamin">
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=bodrulamin&theme=dracula" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bodrulamin&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bodrulamin&theme=darcula" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bodrulamin&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bodrulamin&theme=2077" height="180em" />
-</div>
+[Website](https://bodrulamin.com) · [Resume (PDF)](https://bodrulamin.com/Bodrul_Amin_resume.pdf) · [LinkedIn](https://www.linkedin.com/in/bodrulamin) · [Email](mailto:bodrulaminiu@gmail.com)
